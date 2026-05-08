@@ -1,97 +1,27 @@
 <div align="center">
-  
-# Gustavo Dias Projects
-<br />
-My best projects built with Python, JavaScript/TypeScript, PHP and more.
-Explore the collection and enjoy the journey through my work.
+<h2>Gustavo Dias Projects</h2>
+<p>My best projects built with Python, JavaScript/TypeScript, PHP, Docker, NGINX and more.</p>
 </div>
 
 ---
 
-<div align="center">
-
-<table>
-<tr>
-
-<td width="50%">
-
-## Project One
-
-<img src="https://cohenwoodworking.com/wp-content/uploads/2016/09/image-placeholder-500x500.jpg" width="100%" />
-
-Small description about the project.
-
-### Techs
-`Django` `PostgreSQL` `Docker`
-
-<br>
-
-<a href="https://github.com/user/project-one">
-  Open Project
+<p dir="auto" align="center">
+<a href="https://dmaita.com/" target="_blank">
+<img src="./dma.png" style="max-width: 100%;" />
 </a>
-
-</td>
-
-<td width="50%">
-
-## Project Two
-
-<img src="https://cohenwoodworking.com/wp-content/uploads/2016/09/image-placeholder-500x500.jpg" width="100%" />
-
-Small description about the project.
-
-### Techs
-`React` `TypeScript` `Tailwind`
-
-<br>
-
-<a href="https://github.com/user/project-two">
-  Open Project
+<a href="https://jrlighting.com.br/" target="_blank">
+<img src="./jrlighting.png" style="max-width: 100%;" />
 </a>
-
-</td>
-</tr>
-<tr>
-
-<td width="50%">
-
-## Project One
-
-<img src="https://cohenwoodworking.com/wp-content/uploads/2016/09/image-placeholder-500x500.jpg" width="100%" />
-
-Small description about the project.
-
-### Techs
-`Django` `PostgreSQL` `Docker`
-
-<br>
-
-<a href="https://github.com/user/project-one">
-  Open Project
+<a href="https://netdelivery.netlify.app/" target="_blank">
+<img src="./netdelivery.png" style="max-width: 100%;" />
 </a>
-
-</td>
-
-<td width="50%">
-
-## Project Two
-
-<img src="https://cohenwoodworking.com/wp-content/uploads/2016/09/image-placeholder-500x500.jpg" width="100%" />
-
-Small description about the project.
-
-### Techs
-`React` `TypeScript` `Tailwind`
-
-<br>
-
-<a href="https://github.com/user/project-two">
-  Open Project
+<a href="https://noizprojetosocial.org/" target="_blank">
+<img src="./noiz.png" style="max-width: 100%;" />
 </a>
-
-</td>
-</tr>
-
-</table>
-
-</div>
+<a href="https://appmaster.netlify.app/" target="_blank">
+<img src="./appmaster.png" style="max-width: 100%;" />
+</a>
+<a href="https://buytoday.vercel.app/" target="_blank">
+<img src="./buytoday.png" style="max-width: 100%;" />
+</a>
+</p>
